@@ -1,0 +1,255 @@
+body{
+    background-color: rgb(139, 139, 139);
+    background-image: url(img/fondo2.png);
+    color: rgb(0, 0, 0);
+    margin: 0;
+}
+
+#contenedor{
+    margin: 0 auto;
+    width: 900px;   
+}
+
+nav{
+    background-color: rgba(0, 0, 0, 0.667);
+    text-align: center;
+    height: 60px;
+    width: 900px;
+}
+
+.btnMenu{
+    font-size: 30px;
+    text-decoration: none;
+    color: rgb(226, 226, 226);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 225px;
+}
+
+.btnMenu:hover{
+    color: rgb(165, 165, 165);
+}
+
+
+
+
+header{
+    background-color: rgba(240, 153, 23, 0.959);
+    float: left;
+    height: 250px;
+    
+    width: 240px;
+}
+
+aside{
+    background-color: rgb(240, 153, 23);
+
+    float: left;
+    height: 250px;
+    width: 240px;
+    
+}
+
+
+
+section{
+    background-color: rgba(240, 153, 23, 0.836);
+    float: left;
+    height: 250px;
+    width: 420px;
+}
+
+
+
+#header-1{
+    background-color: rgb(19, 70, 209);
+    
+    float: right;
+    height: 250px;
+    width: 240px;
+}
+
+#aside-1{
+    background-color: rgba(19, 70, 209, 0.84);
+    color: rgb(252, 252, 252);
+    float: right;
+    height: 250px;
+    width: 420px;
+    
+}
+
+#section-1{
+
+    background-color: rgb(19, 70, 209, 0.84);
+    float: left;
+    height: 250px;
+    width: 240px;
+}
+
+#header-2{
+    background-color: rgb(236, 222, 35, 0.801);
+    float: left;
+    height: 250px;
+    width: 420px;
+}
+
+
+
+#aside-2{
+    background-color: rgba(236, 223, 35);
+    float: right;
+   height: 250px;
+    width: 240px;
+    
+}
+
+#section-2{
+    background-color: rgba(236, 223, 35);
+    float: right;
+    height: 250px;
+    width: 240px;
+    
+}
+
+
+
+
+#header-3{
+    background-color: rgba(57, 54, 58, 0.733);
+    float: right;
+    height: 450px;
+    width: 900px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.Nombretittle{
+
+    float: left;
+    height: 100px;
+    text-align: center;
+    width: 300px;
+}
+
+
+.Histo{
+
+    text-align: center;
+    font-size: 20px;
+
+    padding: 20px;
+    
+    height: 250px;
+    width: 380px;
+}
+
+
+#fondotittle{
+   height: 250px;
+
+    width: 240px;
+}
+
+
+
+.tittle{
+
+    text-align: center;
+    font-size: 30px;
+    
+    padding: 20px;
+    height: 210px;
+
+    width: 200px;
+}
+
+
+
+
+#juntos{
+   height: 450px;
+    width: 900px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    background-color: rgba(0, 0, 0, 0.656);
+    float: left;
+    text-align: center;
+    height: 95px;
+    width: 900px;
+}
+
+.redes{
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 1s;
+}
+
+.redes:hover{
+    filter: grayscale(95%);
+    transform: scale(0.8);
+    transition: 1s;
+}
+
+
+.boxmenu{
+    width: 225px;
+    float: left;
+}
+
+.boxmenu:hover{
+    background-color: rgba(37, 37, 37, 0.473);;
+}
